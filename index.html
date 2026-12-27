@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rockville Plumbers: Quality Plumbing Repairs and Services</title>
+<meta name="description" content="Rockville plumbers: residential and commercial plumbing, emergency repairs, drain cleaning, water heaters, hidden leak detection, costs and how to choose a reliable plumber.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10243e;--navy2:#193a63;--cyan:#1b9bc0;--orange:#ff8a2b;--orange2:#b4510a;--ice:#e8f2f8;--paper:#f6f9fc;--line:#cfdde9;--ink:#1b2a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Public Sans',Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.75;font-size:18px;width:100%}
+h1,h2,h3,nav a,.btn,.logo,.callbox,.tile b{font-family:'Archivo',Segoe UI,Arial,sans-serif}
+h1,h2,h3{color:var(--navy);line-height:1.12}
+a{color:var(--orange2);font-weight:700}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:var(--navy);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(16px,4vw,56px);white-space:nowrap}
+.logo{font-weight:800;font-size:1.2rem;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:28px;height:28px;border-radius:50% 50% 50% 6px;background:var(--orange);display:inline-block;position:relative}
+.logo i::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--navy)}
+nav{display:flex;gap:22px;overflow-x:auto}
+nav a{color:#b4cde2;text-decoration:none;font-size:.95rem;font-weight:600}
+nav a:hover{color:#fff}
+.btn{background:var(--orange);color:var(--navy);padding:10px 22px;border-radius:8px;text-decoration:none;font-weight:800;font-size:.95rem;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{background:#ffa254}
+.btn svg{width:18px;height:18px;fill:var(--navy)}
+.hero{background:linear-gradient(125deg,var(--navy) 0%,var(--navy2) 100%);color:#d3e3f1;padding:clamp(48px,8vw,110px) clamp(16px,5vw,72px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5.2vw,4.1rem);margin-bottom:24px;max-width:16ch}
+.hero p{font-size:1.1rem;max-width:64ch;margin-bottom:16px}
+.hero a{color:#ffc795}
+.tiles{display:grid;gap:14px}
+.tile{display:block;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:18px 22px;text-decoration:none;color:#d3e3f1;font-weight:400;transition:.2s}
+.tile:hover{background:rgba(255,255,255,.16)}
+.tile b{display:block;color:#fff;font-size:1.15rem}
+section{padding:clamp(40px,6vw,84px) clamp(16px,5vw,72px)}
+section:nth-of-type(even){background:#fff}
+.in>p{max-width:72ch}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:20px;padding-bottom:10px;border-bottom:4px solid var(--orange);display:inline-block}
+h3{font-size:1.3rem;margin-bottom:8px;color:var(--cyan)}
+p{margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:16px 0 22px;list-style:none}
+.grid li{background:var(--ice);border-left:5px solid var(--cyan);padding:14px 18px;border-radius:6px;font-weight:600;color:var(--navy)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:8px}
+.card{background:var(--ice);border-radius:16px;padding:26px 28px;border-top:5px solid var(--cyan)}
+section:nth-of-type(even) .card{background:var(--paper)}
+.card p:last-child{margin:0}
+.alert{background:#fff2e5;border:2px solid var(--orange);border-radius:14px;padding:22px 26px;max-width:72ch;margin:6px 0 18px}
+.alert p:last-child{margin:0}
+.tw{overflow-x:auto;border-radius:12px;border:1px solid var(--line);margin:16px 0}
+table{width:100%;border-collapse:collapse;min-width:660px;background:#fff}
+th{background:var(--navy);color:#fff;text-align:left;padding:14px 18px;font-family:'Archivo',sans-serif}
+td{padding:12px 18px;border-top:1px solid var(--line)}
+td:first-child{font-weight:700;color:var(--navy)}
+tr:nth-child(even) td{background:var(--ice)}
+.note{font-size:.95rem;color:#4b6075;font-style:italic;max-width:72ch}
+.concl{background:linear-gradient(125deg,var(--navy),var(--navy2))!important;color:#d3e3f1}
+.concl h2{color:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;padding:18px 22px;font-weight:700;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:1.5rem;color:var(--orange2);line-height:1}
+details[open] summary::after{content:"\2212"}
+details[open] summary{background:var(--ice)}
+details p{padding:16px 22px 6px;max-width:72ch}
+footer{background:var(--navy);color:#a3bdd3;padding:52px clamp(16px,5vw,72px) 26px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px}
+footer h3{color:#fff;font-size:1.1rem;margin-bottom:12px}
+footer p{font-size:.97rem}
+footer a{color:#a3bdd3;text-decoration:none;font-weight:400}
+footer a:hover{color:#fff}
+footer li{list-style:none;margin-bottom:8px}
+.callbox{display:inline-flex;align-items:center;gap:12px;background:var(--orange);color:var(--navy)!important;font-weight:800!important;font-size:1.25rem;padding:14px 22px;border-radius:12px;white-space:nowrap;transition:.2s}
+.callbox:hover{background:#ffa254;color:var(--navy)!important}
+.callbox svg{width:22px;height:22px;fill:var(--navy)}
+.soc{display:flex;gap:12px;margin-top:8px}
+.soc a{width:44px;height:44px;border-radius:10px;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:.2s}
+.soc a:hover{background:var(--orange)}
+.soc svg{width:20px;height:20px;fill:#fff}
+.soc a:hover svg{fill:var(--navy)}
+.copy{border-top:1px solid rgba(255,255,255,.18);margin-top:34px;padding-top:20px;font-size:.9rem;text-align:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}nav{display:none}body{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top"><i></i>Rockville Plumbers</a>
+  <nav><a href="#why">Why plumbers</a><a href="#services">Services</a><a href="#emergency">Emergency</a><a href="#cost">Cost</a><a href="#choose">Choose</a><a href="#faqs">FAQs</a></nav>
+  <a class="btn" href="tel:+18312931204"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.600a1 1 0 0 1-.25 1z"/></svg>+1 (831) 293-1204</a>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Rockville Plumbers: Quality Plumbing Repairs and Services</h1>
+    <p>A well-maintained plumbing system is essential for keeping your home comfortable, functional, and protected from unexpected water damage. However, plumbing problems can develop at any time, whether it is a dripping faucet, a damaged sewer line, a blocked kitchen drain, or a water heater that suddenly stops working.</p>
+    <p>Experienced <a href="http://plumbersrockvillemd.us/">Rockville plumbers</a> can help homeowners and business owners identify plumbing issues, restore damaged systems, and prevent unnecessary repair expenses. With professional equipment and practical knowledge, qualified plumbing contractors can handle both routine maintenance and complicated plumbing emergencies.</p>
+    <p>Whether you live in an older residential property or manage a modern commercial building in Rockville, Maryland, understanding your plumbing needs can help you make better decisions and maintain a dependable water supply throughout the year.</p>
+  </div>
+  <div class="tiles">
+    <a class="tile" href="#residential"><b>Residential plumbing</b>Repairs and upgrades for homes</a>
+    <a class="tile" href="#commercial"><b>Commercial plumbing</b>Solutions for local businesses</a>
+    <a class="tile" href="#emergency"><b>Emergency plumbing</b>Urgent help outside business hours</a>
+    <a class="tile" href="#leaks"><b>Hidden leak detection</b>Protect your property from water damage</a>
+  </div>
+</div>
+
+<section id="why"><div class="in">
+  <h2>Why Rockville Plumbers Are Important for Your Property</h2>
+  <p>Plumbing systems contain interconnected pipes, valves, fixtures, drainage networks, and water heating equipment. When one component becomes damaged, it can affect the performance of the entire system.</p>
+  <p>Professional plumbers understand how these components work together. They can investigate plumbing problems, identify their underlying causes, and recommend suitable solutions based on the condition of your property.</p>
+  <p>Hiring a qualified plumbing contractor can also help prevent unnecessary damage caused by incorrect repairs. Professional inspections are particularly valuable when plumbing problems occur behind walls, beneath flooring, or within underground water lines.</p>
+  <p>Investing in quality plumbing services can improve water efficiency, protect your property's value, and reduce the likelihood of recurring plumbing emergencies.</p>
+</div></section>
+
+<section id="reasons"><div class="in">
+  <h2>Common Reasons to Hire Rockville Plumbers</h2>
+  <p>Many plumbing problems begin with minor symptoms that homeowners may overlook. Identifying these warning signs early can help prevent more serious complications.</p>
+  <p>Common situations that require professional plumbing assistance include:</p>
+  <ul class="grid">
+    <li>Persistent water leaks around pipes and plumbing fixtures.</li><li>Slow drainage in kitchen sinks, showers, and bathtubs.</li><li>Unexpected increases in monthly water bills.</li><li>Toilets that frequently clog or continue running.</li><li>Unpleasant odors coming from drainage systems.</li><li>Unusual noises inside water supply pipes.</li><li>Inconsistent water temperatures and insufficient hot water.</li><li>Reduced water pressure throughout the property.</li><li>Water accumulation around basement plumbing equipment.</li><li>Corroded, damaged, or aging plumbing connections.</li><li>Recurring sewer backups and wastewater problems.</li><li>Frozen or burst pipes during colder weather.</li>
+  </ul>
+  <p>A professional plumbing inspection can help determine the severity of these issues and identify appropriate repair options before the situation becomes more expensive.</p>
+</div></section>
+
+<section id="residential"><div class="in">
+  <h2>Residential Plumbing Services in Rockville, Maryland</h2>
+  <p>Residential plumbing services cover everything from minor household repairs to complete plumbing system upgrades. Homeowners depend on properly functioning water connections for cooking, cleaning, bathing, laundry, and other daily activities.</p>
+  <p>Rockville plumbers can repair damaged faucets, replace worn-out valves, install bathroom fixtures, and address problems affecting household water distribution.</p>
+  <p>Older homes may require additional attention because aging pipes and outdated plumbing materials can become increasingly vulnerable to leaks and corrosion.</p>
+  <p>Regular inspections allow homeowners to identify deteriorating components before they fail. Professional maintenance can also improve the performance of plumbing fixtures and reduce unnecessary water consumption.</p>
+</div></section>
+
+<section id="commercial"><div class="in">
+  <h2>Commercial Plumbing Solutions for Local Businesses</h2>
+  <p>Commercial properties often experience greater plumbing demands than residential buildings. Restaurants, offices, hotels, retail stores, and other businesses require reliable water supply and wastewater management systems.</p>
+  <p>A plumbing failure in a commercial property can interrupt business operations, create sanitation concerns, and affect customer satisfaction.</p>
+  <p>Commercial plumbing professionals can inspect drainage networks, repair water supply lines, maintain restroom fixtures, and address plumbing problems affecting business facilities.</p>
+  <p>Preventive maintenance is particularly important for businesses with high daily water consumption. Scheduling inspections and addressing minor issues promptly can reduce unexpected downtime and support a safe working environment.</p>
+</div></section>
+
+<section id="emergency"><div class="in">
+  <h2>Emergency Plumbing Services in Rockville</h2>
+  <p>Plumbing emergencies rarely happen at convenient times. A burst pipe, overflowing toilet, major water leak, or sewage backup can cause extensive damage if immediate action is not taken.</p>
+  <p>Some Rockville plumbers provide <a href="https://plumber-rockville-ac2e09.gitlab.io/">emergency plumbing services</a> outside regular business hours. These services are designed to address urgent problems that cannot safely wait for a scheduled appointment.</p>
+  <div class="alert"><p>When a major water leak occurs, homeowners should shut off the main water supply if it is safe to do so. Avoid entering flooded areas where electrical hazards may be present.</p></div>
+  <p>Contacting an emergency plumbing professional promptly can help limit property damage and restore essential plumbing functions. Always confirm emergency service availability, response times, and potential additional charges.</p>
+</div></section>
+
+<section id="drains"><div class="in">
+  <h2>Professional Drain Cleaning and Blockage Removal</h2>
+  <p>Drainage problems can develop gradually as grease, hair, soap residue, food particles, and other materials accumulate inside pipes. Over time, these substances restrict wastewater flow and create stubborn blockages.</p>
+  <p>Professional drain cleaning services focus on removing obstructions while identifying potential problems within the drainage system.</p>
+  <p>Plumbers may use mechanical drain cleaning equipment, specialized inspection cameras, or hydro jetting when appropriate for the condition of the pipes.</p>
+  <p>Recurring drain blockages may indicate a deeper problem rather than a simple surface obstruction. Professional inspections can help identify damaged pipes, tree root intrusion, or sewer line restrictions that require more extensive repairs.</p>
+  <p>Maintaining clean drainage systems can reduce unpleasant odors, improve wastewater flow, and prevent unexpected backups.</p>
+</div></section>
+
+<section id="services"><div class="in">
+  <h2>Plumbing Services and Their Advantages</h2>
+  <p>Different plumbing problems require different repair techniques. Understanding available services can help property owners communicate their concerns more effectively.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Plumbing Service</th><th>Common Plumbing Issue</th><th>Main Advantage</th></tr></thead>
+    <tbody>
+      <tr><td>Leak Detection</td><td>Concealed water leaks</td><td>Helps prevent structural damage</td></tr>
+      <tr><td>Drain Cleaning</td><td>Blocked drainage pipes</td><td>Restores wastewater flow</td></tr>
+      <tr><td>Pipe Replacement</td><td>Aging or damaged pipes</td><td>Improves system reliability</td></tr>
+      <tr><td>Water Heater Repair</td><td>Insufficient hot water</td><td>Restores household comfort</td></tr>
+      <tr><td>Sewer Line Inspection</td><td>Recurring sewage backups</td><td>Identifies underground problems</td></tr>
+      <tr><td>Toilet Repair</td><td>Running or overflowing toilets</td><td>Reduces unnecessary water usage</td></tr>
+      <tr><td>Faucet Installation</td><td>Damaged plumbing fixtures</td><td>Improves water efficiency</td></tr>
+      <tr><td>Sump Pump Maintenance</td><td>Basement water accumulation</td><td>Helps prevent flooding</td></tr>
+      <tr><td>Emergency Plumbing</td><td>Sudden plumbing failures</td><td>Limits further property damage</td></tr>
+      <tr><td>Water Pressure Testing</td><td>Weak or excessive water pressure</td><td>Identifies distribution problems</td></tr>
+    </tbody></table></div>
+  <p class="note">A qualified plumbing professional can recommend the most appropriate service after evaluating your property's plumbing system.</p>
+</div></section>
+
+<section id="heater"><div class="in">
+  <h2>Water Heater Repair and Replacement</h2>
+  <p>A dependable water heater is essential for maintaining everyday household comfort. When heating equipment develops problems, homeowners may experience inconsistent water temperatures, unusual noises, discolored hot water, or reduced hot water availability.</p>
+  <p>Rockville plumbing professionals can inspect conventional storage tank water heaters and tankless systems to determine the cause of these problems.</p>
+  <p>Sediment buildup, worn heating components, damaged valves, and equipment deterioration can all affect water heater performance.</p>
+  <p>Depending on the age and condition of the system, professional repairs may restore normal functionality. However, replacing an inefficient or severely damaged water heater may provide better long-term value.</p>
+  <p>Selecting a suitable replacement requires consideration of household water demand, energy efficiency, available installation space, and operating costs.</p>
+</div></section>
+
+<section id="leaks"><div class="in">
+  <h2>Hidden Leak Detection and Water Damage Prevention</h2>
+  <p>Hidden water leaks are particularly concerning because they can remain unnoticed for extended periods. Water escaping behind walls, beneath flooring, or inside ceilings may gradually damage building materials and encourage mold growth.</p>
+  <p>Professional leak detection services help locate concealed plumbing problems without unnecessary damage to surrounding structures.</p>
+  <p>Plumbers may use moisture meters, acoustic detection equipment, and pressure testing techniques to investigate suspected leaks.</p>
+  <p>Homeowners should pay attention to unexplained increases in water bills, damp surfaces, musty odors, and discolored walls. Addressing these warning signs promptly can help protect the property's structural condition and reduce water waste.</p>
+</div></section>
+
+<section id="cost"><div class="in">
+  <h2>How Much Do Rockville Plumbing Services Cost?</h2>
+  <p>The cost of hiring Rockville plumbers depends on the type of service required, the complexity of the repair, replacement materials, labor requirements, and accessibility of damaged plumbing components.</p>
+  <p>Replacing a worn faucet cartridge typically requires less work than repairing an underground sewer line or installing an entirely new water heater.</p>
+  <p>Emergency plumbing appointments may also involve additional charges, particularly during weekends, holidays, or late-night hours.</p>
+  <p>Before approving plumbing work, request a written estimate explaining the expected costs. Ask whether diagnostic fees, replacement parts, labor, and potential additional expenses are included.</p>
+  <p>Comparing estimates from qualified contractors can help homeowners find a suitable balance between affordability and professional service quality.</p>
+</div></section>
+
+<section id="choose"><div class="in">
+  <h2>Choosing Reliable Rockville Plumbers</h2>
+  <p>Finding a dependable plumbing contractor requires careful consideration. A reputable professional should communicate clearly, explain available repair options, and provide realistic expectations regarding costs and completion times.</p>
+  <p>Property owners should verify that the contractor holds the appropriate plumbing license for their location and carries suitable insurance coverage.</p>
+  <p>Customer reviews can provide useful information about punctuality, professionalism, communication, and workmanship. It is also worth discussing service warranties before approving major repairs or installations.</p>
+  <p>Avoid choosing a plumbing company solely because it offers the lowest price. Quality materials, professional installation, and reliable workmanship can provide greater long-term value than inexpensive temporary repairs.</p>
+</div></section>
+
+<section id="protect"><div class="in">
+  <h2>Protecting Your Plumbing System Throughout the Year</h2>
+  <p>Preventive maintenance is an effective way to reduce plumbing emergencies and extend the lifespan of household fixtures.</p>
+  <p>During winter, Rockville homeowners should protect exposed pipes in unheated areas from freezing. Throughout the year, avoiding grease disposal in kitchen sinks and keeping non-flushable materials out of toilets can help prevent drainage problems.</p>
+  <p>Regularly checking visible plumbing connections, monitoring water bills, and arranging periodic professional inspections can also help identify developing issues.</p>
+  <p>Taking a proactive approach to plumbing maintenance allows homeowners to address smaller concerns before they develop into expensive repairs.</p>
+</div></section>
+
+<section class="concl" id="conclusion"><div class="in">
+  <h2>Conclusion</h2>
+  <p>Rockville plumbers provide essential services that help homeowners and businesses maintain safe, efficient, and dependable plumbing systems. From emergency repairs and drain cleaning to water heater installation, sewer inspections, and hidden leak detection, professional plumbing assistance can address a wide range of property maintenance needs.</p>
+  <p>Choosing a qualified contractor, recognizing early warning signs, and investing in preventive maintenance can help reduce repair expenses and protect your property from unnecessary water damage.</p>
+  <p>Whether you are experiencing an urgent plumbing emergency or planning a future plumbing upgrade, working with a reliable local professional can help ensure your plumbing system remains functional throughout the year.</p>
+</div></section>
+
+<section id="faqs"><div class="in">
+  <h2>Frequently Asked Questions (FAQs)</h2>
+  <details><summary>What services do Rockville plumbers provide?</summary><p>Rockville plumbers commonly provide pipe repairs, drain cleaning, leak detection, water heater installation, sewer line inspections, fixture replacement, and preventive plumbing maintenance.</p></details>
+  <details><summary>Are emergency plumbers available in Rockville, MD?</summary><p>Some local plumbing companies offer 24-hour emergency assistance. Contact the provider directly to confirm availability, response times, and emergency service charges.</p></details>
+  <details><summary>Why does my kitchen drain keep getting clogged?</summary><p>Recurring kitchen drain blockages may result from grease buildup, food particles, damaged pipes, or deeper drainage system problems. A professional inspection can identify the underlying cause.</p></details>
+  <details><summary>Can plumbers repair underground water leaks?</summary><p>Yes, qualified plumbers can use specialized leak detection equipment to locate underground water leaks and recommend appropriate repair or replacement solutions.</p></details>
+  <details><summary>How can I prevent my pipes from freezing?</summary><p>Insulating exposed pipes, maintaining adequate indoor temperatures, and protecting plumbing connections in unheated areas can help reduce the risk of frozen pipes.</p></details>
+  <details><summary>How often should I schedule plumbing maintenance?</summary><p>An annual plumbing inspection is generally a reasonable starting point. Older properties and buildings with recurring plumbing issues may require more frequent maintenance.</p></details>
+  <details><summary>Do Rockville plumbers install tankless water heaters?</summary><p>Many plumbing professionals install, repair, and maintain tankless water heaters. Confirm that your chosen contractor has experience with your preferred system.</p></details>
+  <details><summary>Is professional drain cleaning better than chemical cleaners?</summary><p>Professional drain cleaning can address deeper blockages and identify underlying plumbing problems. Chemical cleaners may damage certain plumbing materials and are not suitable for every blockage.</p></details>
+</div></section>
+</main>
+
+<footer>
+  <div class="fg">
+    <div><h3>Rockville Plumbers</h3><p>Quality plumbing repairs and services for homes and businesses in Rockville, Maryland.</p>
+      <div class="soc">
+        <a href="https://facebook.com" aria-label="Facebook" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.500 22v-8.200h2.800l.5-3.300h-3.300V8.400c0-.9.400-1.700 1.800-1.700h1.600V3.800c-.3 0-1.300-.2-2.500-.2-2.500 0-4.100 1.500-4.100 4.200v2.700H7.500v3.300h2.800V22z"/></svg></a>
+        <a href="https://instagram.com" aria-label="Instagram" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7.500 2h9A5.500 5.500 0 0 1 22 7.500v9a5.500 5.500 0 0 1-5.500 5.500h-9A5.500 5.500 0 0 1 2 16.500v-9A5.500 5.500 0 0 1 7.500 2zm0 2A3.500 3.500 0 0 0 4 7.500v9A3.500 3.500 0 0 0 7.500 20h9a3.500 3.500 0 0 0 3.500-3.500v-9A3.500 3.500 0 0 0 16.500 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.300-3.300a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400z"/></svg></a>
+        <a href="https://x.com" aria-label="X" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.800 3h3.100l-6.800 7.700L22 21h-6.200l-4.900-6.300L5.300 21H2.200l7.300-8.300L2 3h6.400l4.400 5.800zm-1.100 16.200h1.700L7.400 4.700H5.600z"/></svg></a>
+        <a href="https://youtube.com" aria-label="YouTube" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3z"/></svg></a>
+        <a href="https://linkedin.com" aria-label="LinkedIn" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.500 3A2.200 2.200 0 1 1 4.500 7.400 2.200 2.200 0 0 1 4.500 3zM2.600 9h3.800v12H2.600zM9 9h3.600v1.700c.5-1 1.800-2 3.700-2 3.900 0 4.700 2.600 4.700 6V21h-3.800v-5.500c0-1.400 0-3-1.900-3s-2.200 1.400-2.200 2.900V21H9z"/></svg></a>
+      </div></div>
+    <div><h3>Services</h3><ul><li><a href="#residential">Residential plumbing</a></li><li><a href="#commercial">Commercial plumbing</a></li><li><a href="#emergency">Emergency plumbing</a></li><li><a href="#drains">Drain cleaning</a></li></ul></div>
+    <div><h3>Guides</h3><ul><li><a href="#heater">Water heaters</a></li><li><a href="#leaks">Leak detection</a></li><li><a href="#cost">Plumbing cost</a></li><li><a href="#choose">Choosing a plumber</a></li></ul></div>
+    <div><h3>Call us</h3><p>Plumbing problem? Call now.</p><a class="callbox" href="tel:+18312931204"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.600 10.800a15.100 15.100 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.600a1 1 0 0 1-.25 1z"/></svg><span>+1 (831) 293-1204</span></a></div>
+  </div>
+  <p class="copy">&copy; 2026 Rockville Plumbers. All rights reserved.</p>
+</footer>
+</body>
+</html>
